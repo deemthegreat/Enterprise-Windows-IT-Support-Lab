@@ -1,9 +1,5 @@
 # Enterprise Windows Desktop Support & Help Desk Operations
 
-**Project 3 | Ariz Nadeem | December 3–4, 2026**
-
-> PRIVATE REVIEW DRAFT — not approved for public release. Original screenshots retain internal network and licensing information. Review every image and command before publication.
-
 ## Project overview
 
 This homelab case study documents the deployment of an isolated enterprise Windows domain and its use in a simulated help desk onboarding request. The physical homelab was preserved, with a separate Proxmox virtual network and controlled internet access. The project scope documented here is the completed infrastructure and one completed employee onboarding ticket, not the nine additional tickets in the original plan.
